@@ -97,7 +97,7 @@ namespace BvdR_Lib.Game.Scenarios.Moria
         {
             public async void Start(GameController gameController)
             {
-                HobitCard card = gameController.DrawCard(1)[0];
+                HobbitCard card = gameController.DrawCard(1)[0];
                 await gameController.ChangeState(new SpecificPlayerDiscardState(
                     gameController,
                     [card.Symbols[0], card.Symbols[0]],
@@ -110,7 +110,7 @@ namespace BvdR_Lib.Game.Scenarios.Moria
                     engine =>
                     {
                         //TODO Add boek
-                        engine.GetCurrentPlayer().CardsInHand.Add(/*boek*/ new HobitCard(Cards.BaseCard.CardColor.None, BaseActivityCard.ActivityCardType.Hiding));
+                        engine.GetCurrentPlayer().CardsInHand.Add(/*boek*/ new HobbitCard(Cards.BaseCard.CardColor.None, BaseActivityCard.ActivityCardType.Hiding));
                         return true;
                     }
                 ));

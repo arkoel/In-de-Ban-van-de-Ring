@@ -26,7 +26,7 @@ namespace BvdR_Lib.Game
         private BaseState _state;
         private LinkedList<Player>.Enumerator _playerEnumerator;
         private Random _rng;
-        private Stack<HobitCard> _hobitDeck;
+        private Stack<HobbitCard> _hobitDeck;
         #endregion
 
         #region constructors
@@ -49,7 +49,7 @@ namespace BvdR_Lib.Game
             BigShields = [1, 1, 2, 2, 3, 3];
             _rng = new Random(seed == -1 ? new Random().Next() : seed);
             _hobitDeck = [];
-            SetupHobitDeck();
+            SetupHobbitDeck();
         }
         #endregion
 
@@ -71,25 +71,25 @@ namespace BvdR_Lib.Game
             }
         }
 
-        private void SetupHobitDeck()
+        private void SetupHobbitDeck()
         {
             for (int i = 0; i < 7; i++)
             {
-                _hobitDeck.Push(new HobitCard(Cards.BaseCard.CardColor.White, BaseActivityCard.ActivityCardType.Hiding));
-                _hobitDeck.Push(new HobitCard(Cards.BaseCard.CardColor.White, BaseActivityCard.ActivityCardType.Fighting));
-                _hobitDeck.Push(new HobitCard(Cards.BaseCard.CardColor.White, BaseActivityCard.ActivityCardType.Friendship));
-                _hobitDeck.Push(new HobitCard(Cards.BaseCard.CardColor.White, BaseActivityCard.ActivityCardType.Traveling));
+                _hobitDeck.Push(new HobbitCard(Cards.BaseCard.CardColor.White, BaseActivityCard.ActivityCardType.Hiding));
+                _hobitDeck.Push(new HobbitCard(Cards.BaseCard.CardColor.White, BaseActivityCard.ActivityCardType.Fighting));
+                _hobitDeck.Push(new HobbitCard(Cards.BaseCard.CardColor.White, BaseActivityCard.ActivityCardType.Friendship));
+                _hobitDeck.Push(new HobbitCard(Cards.BaseCard.CardColor.White, BaseActivityCard.ActivityCardType.Traveling));
             }
             for (int i = 0; i < 5; i++)
             {
-                _hobitDeck.Push(new HobitCard(Cards.BaseCard.CardColor.Gray, BaseActivityCard.ActivityCardType.Hiding));
-                _hobitDeck.Push(new HobitCard(Cards.BaseCard.CardColor.Gray, BaseActivityCard.ActivityCardType.Fighting));
-                _hobitDeck.Push(new HobitCard(Cards.BaseCard.CardColor.Gray, BaseActivityCard.ActivityCardType.Friendship));
-                _hobitDeck.Push(new HobitCard(Cards.BaseCard.CardColor.Gray, BaseActivityCard.ActivityCardType.Traveling));
+                _hobitDeck.Push(new HobbitCard(Cards.BaseCard.CardColor.Gray, BaseActivityCard.ActivityCardType.Hiding));
+                _hobitDeck.Push(new HobbitCard(Cards.BaseCard.CardColor.Gray, BaseActivityCard.ActivityCardType.Fighting));
+                _hobitDeck.Push(new HobbitCard(Cards.BaseCard.CardColor.Gray, BaseActivityCard.ActivityCardType.Friendship));
+                _hobitDeck.Push(new HobbitCard(Cards.BaseCard.CardColor.Gray, BaseActivityCard.ActivityCardType.Traveling));
             }
             for (int i = 0; i < 12; i++)
             {
-                _hobitDeck.Push(new HobitCard(Cards.BaseCard.CardColor.White, BaseActivityCard.ActivityCardType.Joker));
+                _hobitDeck.Push(new HobbitCard(Cards.BaseCard.CardColor.White, BaseActivityCard.ActivityCardType.Joker));
             }
         }
 
@@ -105,13 +105,13 @@ namespace BvdR_Lib.Game
                     p.Die(this);
             }
         }
-        public HobitCard[] DrawCard(int n)
+        public HobbitCard[] DrawCard(int n)
         {
-            HobitCard[] topCards = new HobitCard[n];
+            HobbitCard[] topCards = new HobbitCard[n];
             for (int i = 0; i < n; i++)
             {
                 if (_hobitDeck.Count == 0)
-                    SetupHobitDeck(); //Creates new cards instead of shuffling them in the drawpile
+                    SetupHobbitDeck(); //Creates new cards instead of shuffling them in the drawpile
                 topCards[i] = _hobitDeck.Pop();
             }
             return topCards;

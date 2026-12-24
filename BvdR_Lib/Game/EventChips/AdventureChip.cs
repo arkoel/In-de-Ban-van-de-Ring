@@ -9,7 +9,7 @@ namespace BvdR_Lib.Game.EventChips
 {
     public class AdventureChip : IEventChip
     {
-        public HobitCard.ActivityCardType CardType { get; set; }
+        public HobbitCard.ActivityCardType CardType { get; set; }
         public void Play(GameController engine)
         {
             engine.MovePath(engine.MapCardTypeToPathType(CardType));

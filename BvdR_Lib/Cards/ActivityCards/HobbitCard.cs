@@ -7,10 +7,10 @@ using System.Threading.Tasks;
 
 namespace BvdR_Lib.Cards.ActivityCards
 {
-    public class HobitCard : BaseActivityCard
+    public class HobbitCard : BaseActivityCard
     {
         public override ActivityCardType[] Symbols { get; }
-        public HobitCard(CardColor color, ActivityCardType symbol) : base(color)
+        public HobbitCard(CardColor color, ActivityCardType symbol) : base(color)
         {
             Symbols = [symbol];
 
