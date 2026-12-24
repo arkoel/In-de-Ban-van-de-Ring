@@ -1,19 +1,18 @@
 ﻿using BvdR_Lib;
 using BvdR_Lib.Cards;
-using BvdR_Lib.Game;
 using BvdR_Lib.Game.Players;
 using BvdR_Lib.Game.Scenarios;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace BvdR_ConsoleInterface
 {
     internal class ConsoleController : BvdR_Lib.BvdR_UserInput
     {
         public ConsoleController() { }
+
+        public Task<object> MakeChoice(object[] Options)
+        {
+            throw new NotImplementedException();
+        }
 
         Task<BaseCard[]> BvdR_UserInput.ChooseCards(BaseCard[] cards, int amount)
         {
