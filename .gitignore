@@ -25,6 +25,10 @@
 # Visual Studio cache directory
 .vs/
 
+# .NET build output
+**/[Bb]in/
+**/[Oo]bj/
+
 # Gradle cache directory
 .gradle/
 
